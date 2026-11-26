@@ -5,26 +5,47 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1)\n"
-"POT-Creation-Date: 2026-11-02T08:22:46.581Z\n"
-"PO-Revision-Date: 2026-11-02T08:22:46.583Z\n"
+"POT-Creation-Date: 2026-11-26T09:20:47.380Z\n"
+"PO-Revision-Date: 2026-11-26T09:20:47.381Z\n"
+
+msgid "Climate & Health Bulletin"
+msgstr "Climate & Health Bulletin"
+
+msgid "Ministry of Health, Malawi"
+msgstr "Ministry of Health, Malawi"
+
+msgid "Main navigation"
+msgstr "Main navigation"
 
 msgid "Home"
 msgstr "Home"
 
-msgid "Archived Bulletins"
-msgstr "Archived Bulletins"
+msgid "Predictions"
+msgstr "Predictions"
+
+msgid "Archive"
+msgstr "Archive"
+
+msgid "Recipient lists"
+msgstr "Recipient lists"
 
 msgid "Settings"
 msgstr "Settings"
+
+msgid "Settings sections"
+msgstr "Settings sections"
+
+msgid "Signed in through DHIS2"
+msgstr "Signed in through DHIS2"
+
+msgid "Account details from your instance"
+msgstr "Account details from your instance"
 
 msgid "Hide navigation"
 msgstr "Hide navigation"
 
 msgid "Show navigation"
 msgstr "Show navigation"
-
-msgid "Climate & Health Bulletin"
-msgstr "Climate & Health Bulletin"
 
 msgid "Bulletin not found"
 msgstr "Bulletin not found"
@@ -142,6 +163,9 @@ msgstr "Generated on {{date}}"
 msgid "N/A"
 msgstr "N/A"
 
+msgid "Archived Bulletins"
+msgstr "Archived Bulletins"
+
 msgid "Welcome to your bulletin management dashboard."
 msgstr "Welcome to your bulletin management dashboard."
 
@@ -199,6 +223,704 @@ msgstr "Learn more about Bulletin settings"
 
 msgid "Please select a period and organisation unit to start creating the bulletin."
 msgstr "Please select a period and organisation unit to start creating the bulletin."
+
+msgid "Programmes"
+msgstr "Programmes"
+
+msgid "Observed data mapping"
+msgstr "Observed data mapping"
+
+msgid "Prediction setups"
+msgstr "Prediction setups"
+
+msgid "Actions and roles"
+msgstr "Actions and roles"
+
+msgid "Templates"
+msgstr "Templates"
+
+msgid "Connections"
+msgstr "Connections"
+
+msgid "Close"
+msgstr "Close"
+
+msgid ""
+"Changes are applied for this session only. API integration is not connected "
+"yet."
+msgstr ""
+"Changes are applied for this session only. API integration is not connected "
+"yet."
+
+msgid "Not assigned"
+msgstr "Not assigned"
+
+msgid "Setup in progress"
+msgstr "Setup in progress"
+
+msgid "Officer selects level"
+msgstr "Officer selects level"
+
+msgid "No default list"
+msgstr "No default list"
+
+msgid "New list · no recipients"
+msgstr "New list · no recipients"
+
+msgid "Programme added to this prototype session."
+msgstr "Programme added to this prototype session."
+
+msgid "New data"
+msgstr "New data"
+
+msgid "Not mapped"
+msgstr "Not mapped"
+
+msgid "Not used yet"
+msgstr "Not used yet"
+
+msgid "New climate variable"
+msgstr "New climate variable"
+
+msgid "Prototype · not connected"
+msgstr "Prototype · not connected"
+
+msgid "Schedule will come from CHAP"
+msgstr "Schedule will come from CHAP"
+
+msgid "Organisation units will come from CHAP"
+msgstr "Organisation units will come from CHAP"
+
+msgid "Alert policy will come from CHAP"
+msgstr "Alert policy will come from CHAP"
+
+msgid "Add your first programme"
+msgstr "Add your first programme"
+
+msgid ""
+"A programme is one bulletin stream, such as Malaria or EPI monthly. Adding "
+"one walks you through everything it needs, one page at a time. Steps that "
+"do not apply are skipped."
+msgstr ""
+"A programme is one bulletin stream, such as Malaria or EPI monthly. Adding "
+"one walks you through everything it needs, one page at a time. Steps that "
+"do not apply are skipped."
+
+msgid "Add programme"
+msgstr "Add programme"
+
+msgid ""
+"Each programme has its own prediction setup or observed data, actions, "
+"templates and recipients. Changing one never changes another."
+msgstr ""
+"Each programme has its own prediction setup or observed data, actions, "
+"templates and recipients. Changing one never changes another."
+
+msgid "Programme"
+msgstr "Programme"
+
+msgid "Programme Officer group"
+msgstr "Programme Officer group"
+
+msgid "Ready to generate?"
+msgstr "Ready to generate?"
+
+msgid "Edit basics"
+msgstr "Edit basics"
+
+msgid "Deactivate {{name}}"
+msgstr "Deactivate {{name}}"
+
+msgid "Deactivated"
+msgstr "Deactivated"
+
+msgid ""
+"Deactivating a programme stops new bulletins. Certified bulletins stay in "
+"the archive."
+msgstr ""
+"Deactivating a programme stops new bulletins. Certified bulletins stay in "
+"the archive."
+
+msgid "Observed data for routine reports"
+msgstr "Observed data for routine reports"
+
+msgid ""
+"Only programmes without a CHAP prediction setup appear here. Existing "
+"settings values are shown as migrated rows."
+msgstr ""
+"Only programmes without a CHAP prediction setup appear here. Existing "
+"settings values are shown as migrated rows."
+
+msgid "mapped"
+msgstr "mapped"
+
+msgid "No programmes yet"
+msgstr "No programmes yet"
+
+msgid "Add data"
+msgstr "Add data"
+
+msgid "No observed data mapped yet"
+msgstr "No observed data mapped yet"
+
+msgid "Add a programme and map the DHIS2 data elements its bulletin needs."
+msgstr "Add a programme and map the DHIS2 data elements its bulletin needs."
+
+msgid "Role in the bulletin"
+msgstr "Role in the bulletin"
+
+msgid "DHIS2 data element or indicator"
+msgstr "DHIS2 data element or indicator"
+
+msgid "Aggregation"
+msgstr "Aggregation"
+
+msgid "State"
+msgstr "State"
+
+msgid "Used by"
+msgstr "Used by"
+
+msgid "Display name"
+msgstr "Display name"
+
+msgid "Choose or enter a data element"
+msgstr "Choose or enter a data element"
+
+msgid "Mapped"
+msgstr "Mapped"
+
+msgid "Legacy mapping fields preserved"
+msgstr "Legacy mapping fields preserved"
+
+msgid "Last value"
+msgstr "Last value"
+
+msgid "Remove {{name}}"
+msgstr "Remove {{name}}"
+
+msgid ""
+"The first three mappings are used by the status block; additional rows are "
+"available to templates."
+msgstr ""
+"The first three mappings are used by the status block; additional rows are "
+"available to templates."
+
+msgid "Climate data for bulletins, shared by all programmes"
+msgstr "Climate data for bulletins, shared by all programmes"
+
+msgid ""
+"Map historical values, seasonal forecasts and outlook classes. A CHAP setup "
+"only provides its historical model inputs."
+msgstr ""
+"Map historical values, seasonal forecasts and outlook classes. A CHAP setup "
+"only provides its historical model inputs."
+
+msgid "Shared"
+msgstr "Shared"
+
+msgid "Variable"
+msgstr "Variable"
+
+msgid "Historical"
+msgstr "Historical"
+
+msgid "Seasonal forecast"
+msgstr "Seasonal forecast"
+
+msgid "Outlook class"
+msgstr "Outlook class"
+
+msgid "Variable name"
+msgstr "Variable name"
+
+msgid "Choose…"
+msgstr "Choose…"
+
+msgid "Add climate variable"
+msgstr "Add climate variable"
+
+msgid "Linked prediction setups"
+msgstr "Linked prediction setups"
+
+msgid ""
+"Setups and their model details come from CHAP. This preview keeps setup "
+"records local until the integration is provided."
+msgstr ""
+"Setups and their model details come from CHAP. This preview keeps setup "
+"records local until the integration is provided."
+
+msgid "Link a setup"
+msgstr "Link a setup"
+
+msgid "No prediction setups linked"
+msgstr "No prediction setups linked"
+
+msgid ""
+"Create a programme first, then link its CHAP prediction setup when the "
+"service integration is available."
+msgstr ""
+"Create a programme first, then link its CHAP prediction setup when the "
+"service integration is available."
+
+msgid "Model pending"
+msgstr "Model pending"
+
+msgid "Prototype record"
+msgstr "Prototype record"
+
+msgid "Period type and schedule"
+msgstr "Period type and schedule"
+
+msgid "Organisation units"
+msgstr "Organisation units"
+
+msgid "Alert policy"
+msgstr "Alert policy"
+
+msgid ""
+"Read-only setup details and CHAP reachability will be populated by the "
+"later API integration."
+msgstr ""
+"Read-only setup details and CHAP reachability will be populated by the "
+"later API integration."
+
+msgid "CHAP route integration pending"
+msgstr "CHAP route integration pending"
+
+msgid "Recommended actions"
+msgstr "Recommended actions"
+
+msgid ""
+"Defaults appear in each bulletin. Officers can edit their own copy without "
+"changing this configuration."
+msgstr ""
+"Defaults appear in each bulletin. Officers can edit their own copy without "
+"changing this configuration."
+
+msgid "Add a programme to configure actions"
+msgstr "Add a programme to configure actions"
+
+msgid "Recommended actions are attached to a programme and its alert levels."
+msgstr "Recommended actions are attached to a programme and its alert levels."
+
+msgid "Language"
+msgstr "Language"
+
+msgid "Insert placeholder"
+msgstr "Insert placeholder"
+
+msgid "Alert · predicted median above the alarm threshold"
+msgstr "Alert · predicted median above the alarm threshold"
+
+msgid "Watch · action for districts approaching the threshold"
+msgstr "Watch · action for districts approaching the threshold"
+
+msgid "Normal · within the expected range"
+msgstr "Normal · within the expected range"
+
+msgid "No text yet. Add an action before this programme can be marked ready."
+msgstr "No text yet. Add an action before this programme can be marked ready."
+
+msgid "Write the recommended action"
+msgstr "Write the recommended action"
+
+msgid "Access and workflow roles"
+msgstr "Access and workflow roles"
+
+msgid "Assign DHIS2 user roles or groups to the workflow roles."
+msgstr "Assign DHIS2 user roles or groups to the workflow roles."
+
+msgid "Role"
+msgstr "Role"
+
+msgid "Allows"
+msgstr "Allows"
+
+msgid "DHIS2 user roles or groups"
+msgstr "DHIS2 user roles or groups"
+
+msgid "Select roles or groups"
+msgstr "Select roles or groups"
+
+msgid "Migrated"
+msgstr "Migrated"
+
+msgid "Existing distribution access"
+msgstr "Existing distribution access"
+
+msgid "These legacy role IDs are preserved but not assigned to a new workflow role."
+msgstr "These legacy role IDs are preserved but not assigned to a new workflow role."
+
+msgid "The certifier must not be the person who generated the bulletin."
+msgstr "The certifier must not be the person who generated the bulletin."
+
+msgid "This rule is a prototype setting; enforcement requires the API integration."
+msgstr "This rule is a prototype setting; enforcement requires the API integration."
+
+msgid "DHIS2 roles could not be loaded. Existing role IDs remain visible above."
+msgstr "DHIS2 roles could not be loaded. Existing role IDs remain visible above."
+
+msgid "General"
+msgstr "General"
+
+msgid "Set defaults used in newly generated bulletins."
+msgstr "Set defaults used in newly generated bulletins."
+
+msgid "Bulletin title prefix"
+msgstr "Bulletin title prefix"
+
+msgid "Bulletin display icon"
+msgstr "Bulletin display icon"
+
+msgid "Unassigned"
+msgstr "Unassigned"
+
+msgid "Bulletin templates"
+msgstr "Bulletin templates"
+
+msgid ""
+"Every published version is kept. A bulletin keeps the version it was built "
+"from."
+msgstr ""
+"Every published version is kept. A bulletin keeps the version it was built "
+"from."
+
+msgid "New template in builder"
+msgstr "New template in builder"
+
+msgid "Prediction setup level only"
+msgstr "Prediction setup level only"
+
+msgid "New template as code"
+msgstr "New template as code"
+
+msgid "No templates yet"
+msgstr "No templates yet"
+
+msgid ""
+"Create a template after adding a programme. Template builder and version "
+"storage are part of the future API integration."
+msgstr ""
+"Create a template after adding a programme. Template builder and version "
+"storage are part of the future API integration."
+
+msgid "Template"
+msgstr "Template"
+
+msgid "Edited in"
+msgstr "Edited in"
+
+msgid "Level"
+msgstr "Level"
+
+msgid "Version"
+msgstr "Version"
+
+msgid "Recipients"
+msgstr "Recipients"
+
+msgid "Template editing will be connected to the template API later."
+msgstr "Template editing will be connected to the template API later."
+
+msgid "Preview"
+msgstr "Preview"
+
+msgid "New code template"
+msgstr "New code template"
+
+msgid "Name"
+msgstr "Name"
+
+msgid "Cancel"
+msgstr "Cancel"
+
+msgid "Create draft"
+msgstr "Create draft"
+
+msgid "Upload a template"
+msgstr "Upload a template"
+
+msgid ""
+"HTML template files will be validated and versioned when the API "
+"integration is available."
+msgstr ""
+"HTML template files will be validated and versioned when the API "
+"integration is available."
+
+msgid "Choose an HTML file"
+msgstr "Choose an HTML file"
+
+msgid "{{name}} is selected locally; it has not been uploaded."
+msgstr "{{name}} is selected locally; it has not been uploaded."
+
+msgid ""
+"This screen is ready for DHIS2 route integration. Addresses, credentials "
+"and route tests are not available in this UI-only prototype."
+msgstr ""
+"This screen is ready for DHIS2 route integration. Addresses, credentials "
+"and route tests are not available in this UI-only prototype."
+
+msgid "Prediction setups, forecasts and alert decisions"
+msgstr "Prediction setups, forecasts and alert decisions"
+
+msgid "Certified bulletins and delivery status"
+msgstr "Certified bulletins and delivery status"
+
+msgid "Integration pending"
+msgstr "Integration pending"
+
+msgid "DHIS2 route code"
+msgstr "DHIS2 route code"
+
+msgid "Called as"
+msgstr "Called as"
+
+msgid ""
+"External service credentials must remain in the DHIS2 route and must never "
+"be stored in this app."
+msgstr ""
+"External service credentials must remain in the DHIS2 route and must never "
+"be stored in this app."
+
+msgid ""
+"The API contract and route-authority requirements will be provided before "
+"these controls are connected."
+msgstr ""
+"The API contract and route-authority requirements will be provided before "
+"these controls are connected."
+
+msgid "Bulletin configuration"
+msgstr "Bulletin configuration"
+
+msgid ""
+"Configure programmes, prediction setups, observed data, actions, roles and "
+"templates for future bulletins."
+msgstr ""
+"Configure programmes, prediction setups, observed data, actions, roles and "
+"templates for future bulletins."
+
+msgid "Unsaved changes"
+msgstr "Unsaved changes"
+
+msgid "No unsaved changes"
+msgstr "No unsaved changes"
+
+msgid "Save configuration"
+msgstr "Save configuration"
+
+msgid "Dismiss"
+msgstr "Dismiss"
+
+msgid ""
+"Could not read the existing settings. The prototype is using empty "
+"defaults; migrated values may be unavailable."
+msgstr ""
+"Could not read the existing settings. The prototype is using empty "
+"defaults; migrated values may be unavailable."
+
+msgid ""
+"Could not load DHIS2 roles. Existing role IDs remain visible where "
+"available."
+msgstr ""
+"Could not load DHIS2 roles. Existing role IDs remain visible where "
+"available."
+
+msgid "Loading DHIS2 roles…"
+msgstr "Loading DHIS2 roles…"
+
+msgid "active programmes"
+msgstr "active programmes"
+
+msgid "All programmes"
+msgstr "All programmes"
+
+msgid "Prototype preview only · No new settings are written to DHIS2."
+msgstr "Prototype preview only · No new settings are written to DHIS2."
+
+msgid "Existing configuration loaded for migration preview"
+msgstr "Existing configuration loaded for migration preview"
+
+msgid "Edit programme"
+msgstr "Edit programme"
+
+msgid "Programme name"
+msgstr "Programme name"
+
+msgid "e.g. Malaria"
+msgstr "e.g. Malaria"
+
+msgid "Reporting period"
+msgstr "Reporting period"
+
+msgid "DHIS2 group integration will be connected later."
+msgstr "DHIS2 group integration will be connected later."
+
+msgid "Choose a group"
+msgstr "Choose a group"
+
+msgid "What data does this programme use?"
+msgstr "What data does this programme use?"
+
+msgid "Observed data"
+msgstr "Observed data"
+
+msgid "Use routine DHIS2 data elements and indicators."
+msgstr "Use routine DHIS2 data elements and indicators."
+
+msgid "CHAP prediction setup"
+msgstr "CHAP prediction setup"
+
+msgid "Link an existing CHAP setup after the service API is configured."
+msgstr "Link an existing CHAP setup after the service API is configured."
+
+msgid ""
+"The selected source can be configured later in Observed data mapping or "
+"Prediction setups."
+msgstr ""
+"The selected source can be configured later in Observed data mapping or "
+"Prediction setups."
+
+msgid "Default recommended action"
+msgstr "Default recommended action"
+
+msgid "You can define Alert, Watch and Normal actions in Actions and roles later."
+msgstr "You can define Alert, Watch and Normal actions in Actions and roles later."
+
+msgid "Write an optional starting action"
+msgstr "Write an optional starting action"
+
+msgid "Template name"
+msgstr "Template name"
+
+msgid "Optional. You can create templates from the Templates section later."
+msgstr "Optional. You can create templates from the Templates section later."
+
+msgid "e.g. Monthly malaria bulletin"
+msgstr "e.g. Monthly malaria bulletin"
+
+msgid "Default recipient list"
+msgstr "Default recipient list"
+
+msgid "Optional. Recipient lists can be managed separately."
+msgstr "Optional. Recipient lists can be managed separately."
+
+msgid "e.g. National programme"
+msgstr "e.g. National programme"
+
+msgid "{{name}} is ready to add"
+msgstr "{{name}} is ready to add"
+
+msgid "Your programme"
+msgstr "Your programme"
+
+msgid ""
+"You can continue setup in each section. This prototype keeps the new "
+"programme in this browser session only."
+msgstr ""
+"You can continue setup in each section. This prototype keeps the new "
+"programme in this browser session only."
+
+msgid "Data source"
+msgstr "Data source"
+
+msgid "Back"
+msgstr "Back"
+
+msgid "Continue"
+msgstr "Continue"
+
+msgid "Link a prediction setup"
+msgstr "Link a prediction setup"
+
+msgid "Setup name"
+msgstr "Setup name"
+
+msgid "Model"
+msgstr "Model"
+
+msgid "Loaded from CHAP later"
+msgstr "Loaded from CHAP later"
+
+msgid "This creates a local prototype record only; it does not call CHAP."
+msgstr "This creates a local prototype record only; it does not call CHAP."
+
+msgid "Add setup"
+msgstr "Add setup"
+
+msgid ""
+"View prediction runs, alerts and decisions from connected prediction "
+"services."
+msgstr ""
+"View prediction runs, alerts and decisions from connected prediction "
+"services."
+
+msgid "Predictions will appear here"
+msgstr "Predictions will appear here"
+
+msgid ""
+"The CHAP route integration will populate prediction runs and alerts after "
+"the API contract is provided."
+msgstr ""
+"The CHAP route integration will populate prediction runs and alerts after "
+"the API contract is provided."
+
+msgid "View connections"
+msgstr "View connections"
+
+msgid ""
+"Who receives bulletins and on which channel. Lists are managed separately "
+"from Settings; CAPS handles delivery."
+msgstr ""
+"Who receives bulletins and on which channel. Lists are managed separately "
+"from Settings; CAPS handles delivery."
+
+msgid "New list"
+msgstr "New list"
+
+msgid "Lists"
+msgstr "Lists"
+
+msgid "New list name"
+msgstr "New list name"
+
+msgid "List name"
+msgstr "List name"
+
+msgid "Create list"
+msgstr "Create list"
+
+msgid "Saved this session"
+msgstr "Saved this session"
+
+msgid "Save list"
+msgstr "Save list"
+
+msgid ""
+"Recipient records, DHIS2 groups and delivery preferences will be connected "
+"when the API is available."
+msgstr ""
+"Recipient records, DHIS2 groups and delivery preferences will be connected "
+"when the API is available."
+
+msgid "No recipients added yet"
+msgstr "No recipients added yet"
+
+msgid ""
+"Import from a DHIS2 user group or add external contacts after the recipient "
+"API is connected."
+msgstr ""
+"Import from a DHIS2 user group or add external contacts after the recipient "
+"API is connected."
+
+msgid "Create your first recipient list"
+msgstr "Create your first recipient list"
+
+msgid "Lists can be selected as defaults by bulletin templates."
+msgstr "Lists can be selected as defaults by bulletin templates."
+
+msgid "Prototype preview only · Changes are session-only."
+msgstr "Prototype preview only · Changes are session-only."
 
 msgid "Nothing to export — the bulletin preview could not be found"
 msgstr "Nothing to export — the bulletin preview could not be found"
